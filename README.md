@@ -24,6 +24,7 @@ Seasonal-naive and Ridge baselines → Random Forest → LightGBM/XGBoost → LS
 **Published benchmark on this dataset:** Ullah et al. (2023), PeerJ Computer Science 9:e1487 — single-step MAPE 2.38%, multi-step MAPE 3.72%. This project aims to match or beat it with a fully open pipeline, and will report whatever the executed results show.
 
 ## Repository layout
+- `PROJECT_PLAN.md` — detailed day-by-day project plan: daily tasks, deliverables, acceptance criteria and commit messages for the full 18 working days
 - `src/` — download, integrity-check, feature and model code
 - `reports/` — dated research notes and progress reports
 - `results/` — metrics tables from executed runs
