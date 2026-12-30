@@ -1,0 +1,26 @@
+Pakistan Electricity Load Forecasting
+Copyright (c) 2026 Muhammad Umair Naveed. All rights reserved.
+
+CREDIT / WATERMARK REQUIREMENT
+------------------------------
+All original work in this repository - code, research notes, progress
+reports, figures, results, documentation, and the research paper draft -
+is the work of Muhammad Umair Naveed.
+
+You may view and fork this repository on GitHub for personal study.
+You may NOT copy, redistribute, publish, sell, or reuse this work, in
+whole or in part, without:
+  1. prior written permission from Muhammad Umair Naveed, AND
+  2. clear, visible credit to "Muhammad Umair Naveed" with a link to
+     https://github.com/mohammadumair-lgtm/pakistan-electricity-load-forecasting
+     in every copy, figure, report, presentation, or derivative work.
+
+Removing the author's name, watermark, or credit line from any file,
+figure, or report is not permitted.
+
+THIRD-PARTY DATA (not covered by the above)
+-------------------------------------------
+- NTDC hourly load data (data/raw/NTDC_2015_2020.csv), Zenodo record
+  24023127, is CC0 1.0 and remains under its original terms.
+- Open-Meteo / ERA5 weather data, when added, is CC BY 4.0 with
+  attribution to Open-Meteo.

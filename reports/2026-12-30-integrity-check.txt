@@ -1,0 +1,22 @@
+Columns: ['DATE', 'HOUR', 'SYSLOAD']
+Rows: 46632
+Parsed timestamps: 46631 (unparseable: 0, out-of-range anomalies: 1)
+  anomaly row 46608: out-of-range date {'DATE': '31/12/1904', 'HOUR': '1', 'SYSLOAD': ''}
+Range: 2015-01-01 00:00:00 to 2020-05-01 23:00:00
+Unique timestamps: 46580
+Duplicate timestamps: 51
+Non-hourly gaps: 50 (missing hours inside span: 172)
+  gap 2015-01-07 22:00:00 -> 2015-01-08 01:00:00 (3h)
+  gap 2015-03-12 01:00:00 -> 2015-03-12 03:00:00 (2h)
+  gap 2015-06-05 07:00:00 -> 2015-06-06 08:00:00 (25h)
+  gap 2015-07-03 00:00:00 -> 2015-07-03 02:00:00 (2h)
+  gap 2016-01-07 22:00:00 -> 2016-01-08 01:00:00 (3h)
+  gap 2016-02-28 23:00:00 -> 2016-03-01 00:00:00 (25h)
+  gap 2016-03-12 01:00:00 -> 2016-03-12 03:00:00 (2h)
+  gap 2016-06-05 07:00:00 -> 2016-06-06 08:00:00 (25h)
+  gap 2017-01-07 22:00:00 -> 2017-01-08 01:00:00 (3h)
+  gap 2017-03-12 01:00:00 -> 2017-03-12 03:00:00 (2h)
+Missing/non-numeric load values: 26
+Load MW: min=473.0 max=24786.0 mean=12773.4
+Published dataset claim: 46,944 hours, 2015-01-01 to 2020-04-30.
+Actual rows: 46632; actual span ends 2020-05-01 23:00:00 (includes 2020-05-01).
