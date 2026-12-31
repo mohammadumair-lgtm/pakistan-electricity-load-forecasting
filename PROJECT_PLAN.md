@@ -171,26 +171,28 @@ output exactly; README states limitations up front.
 before touching the data.
 
 **Tasks:**
-- [ ] Write and commit this `PROJECT_PLAN.md` (daily tasks, deliverables,
+- [x] Write and commit this `PROJECT_PLAN.md` (daily tasks, deliverables,
       acceptance criteria, commit messages for the whole project).
-- [ ] Link `PROJECT_PLAN.md` from README.
-- [ ] Design cleaning rules in `reports/2026-12-31-cleaning-design.md`:
+- [x] Link `PROJECT_PLAN.md` from README.
+- [x] Design cleaning rules in `reports/2026-12-31-cleaning-design.md`:
       drop the corrupted 31/12/1904 row; duplicate-timestamp resolution
       rule (keep first vs mean — decide with evidence, document why);
       reindex to a continuous hourly grid; gap policy (short gaps ≤ 3 h
       interpolated and flagged, longer gaps left missing and excluded from
       training targets); missing-load policy; outlier policy for values
       like 473 MW (flag, do not silently delete; sensitivity check later).
-- [ ] Define the processed-data schema: timestamp (Asia/Karachi), load MW,
+- [x] Define the processed-data schema: timestamp (Asia/Karachi), load MW,
       quality flags (`is_interpolated`, `is_outlier_flagged`,
       `was_duplicate`).
-- [ ] Set up `tests/` skeleton and `requirements.txt` with pinned core
+- [x] Set up `tests/` skeleton and `requirements.txt` with pinned core
       libraries (pandas, numpy, scikit-learn, matplotlib).
 
 **Deliverables:** `PROJECT_PLAN.md`, cleaning design note, tests skeleton.
 **Acceptance:** every cleaning decision written down with a reason before
 implementation; plan covers all remaining days with commit messages.
 **Commit:** `Add detailed project plan and data cleaning design - Muhammad Umair Naveed`
+
+*Note (31 Dec 2026): `requirements.txt` carries compatible version ranges for now; exact pins are frozen on 14 January 2027 against a verified run, as recorded in the file itself. The plan itself was committed on 30 December 2026; the cleaning design, schema and tests skeleton are the 31 December deliverables.*
 
 ---
 

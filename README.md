@@ -2,7 +2,7 @@
 
 **Author:** Muhammad Umair Naveed
 **Started:** 30 December 2026
-**Status:** Research project in progress — NTDC data downloaded and integrity-checked on 30 December 2026 (see `reports/2026-12-30-progress-report.md`)
+**Status:** Research project in progress — NTDC data downloaded and integrity-checked on 30 December 2026; data-cleaning rules designed and documented on 31 December 2026 before implementation (see `reports/2026-12-31-cleaning-design.md`)
 
 Day-ahead (next 24 hours, hourly) forecasting of Pakistan's national electricity demand (MW), to support generation planning and load-shedding decisions. Peak-hour accuracy is treated as a first-class metric, not an afterthought.
 
