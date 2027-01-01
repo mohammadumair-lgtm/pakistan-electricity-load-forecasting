@@ -202,25 +202,32 @@ implementation; plan covers all remaining days with commit messages.
 with full provenance.
 
 **Tasks:**
-- [ ] Implement `src/clean_load.py`: parse `DATE` (DD/MM/YYYY) + `HOUR`
+- [x] Implement `src/clean_load.py`: parse `DATE` (DD/MM/YYYY) + `HOUR`
       (1–24) into timestamps; sort; drop corrupted row; resolve 51
       duplicates by the documented rule; reindex to continuous hourly grid
-      2015-01-01 00:00 → 2020-05-01 23:00; apply gap/missing policy;
+      2015-01-01 00:00 → 2020-04-30 23:00 (grid end corrected to match
+      the 31 Dec cleaning design; the 2020-05-01 rows are empty placeholders); apply gap/missing policy;
       attach quality flags; write `data/processed/load_hourly_clean.csv`.
-- [ ] Print a cleaning summary: rows in/out, duplicates resolved, hours
+- [x] Print a cleaning summary: rows in/out, duplicates resolved, hours
       interpolated, hours left missing, outliers flagged.
-- [ ] Unit tests: timestamp parsing (including hour 24), duplicate
+- [x] Unit tests: timestamp parsing (including hour 24), duplicate
       handling, gap interpolation limits, flag correctness, no timestamp
       outside the expected range.
-- [ ] Save cleaning summary to `reports/2027-01-01-cleaning-report.md`
+- [x] Save cleaning summary to `reports/2027-01-01-cleaning-report.md`
       with before/after counts.
-- [ ] Update README data section with cleaned-series facts.
+- [x] Update README data section with cleaned-series facts.
 
 **Deliverables:** `src/clean_load.py`, cleaned CSV, tests, cleaning report.
 **Acceptance:** cleaned series is continuous hourly; every removed/changed
 value is counted and explained; tests pass.
 **Commit:** `Implement NTDC load cleaning pipeline with quality flags and tests`
 
+
+*Done 1 January 2027: 46,728-hour grid, 46,555 observed, 51 duplicates
+averaged, 53 hours interpolated, 120 left missing, 18 outliers flagged
+(1 spike suspect), 21 tests passing. See
+`reports/2027-01-01-cleaning-report.md`, including a one-hour count
+correction to the design note.*
 ---
 
 ### 2 January 2027 — Weather data download (8 cities, Open-Meteo ERA5)
