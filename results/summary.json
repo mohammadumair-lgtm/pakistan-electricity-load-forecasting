@@ -1,0 +1,12 @@
+{
+  "author": "Muhammad Umair Naveed",
+  "seed": 42,
+  "stack_weights": {
+    "LightGBM": 0.058524993535897574,
+    "XGBoost": 0.02676421281079353,
+    "Random Forest": 0.0,
+    "MLP ensemble (deep)": 0.5816329202703302,
+    "Ridge": 0.3597845142234545
+  },
+  "conformal_correction_mw": 356.76640662149964
+}

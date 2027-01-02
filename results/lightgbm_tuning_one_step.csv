@@ -1,0 +1,5 @@
+objective,num_leaves,learning_rate,n_estimators,validation_mape,reg_lambda
+regression,31,0.05,800,2.601816236568059,
+mae,31,0.03,1500,2.4925824539211177,5.0
+mae,63,0.03,1500,2.502643532739871,5.0
+huber,31,0.03,1500,3.3633915888659383,5.0

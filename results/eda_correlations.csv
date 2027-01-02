@@ -1,0 +1,6 @@
+variable,pearson_with_load
+weighted_no_karachi_temperature_c,0.7729549491118226
+weighted_no_karachi_humidity_pct,-0.2953633043811114
+lahore_temperature_c,0.7549831260003869
+weighted_temperature_c,0.7461746503974267
+equal_weight_temperature_c,0.7777628590848159

@@ -4,7 +4,7 @@
 **GitHub:** https://github.com/mohammadumair-lgtm/pakistan-electricity-load-forecasting
 **Started:** 30 December 2026
 **Planned duration:** 18 working days, 30 December 2026 – 16 January 2027
-**Status:** In progress
+**Status:** Complete (2 January 2027, compressed schedule — see `reports/2027-01-02-final-report.md` for deliverables and honest deviations, incl. no TCN)
 
 > © 2026 Muhammad Umair Naveed. Reuse requires written permission and clear,
 > visible credit — see `LICENSE`. Do not remove the author's name, watermark,
@@ -235,26 +235,28 @@ correction to the design note.*
 **Objective:** Build the weather feature source with documented weighting.
 
 **Tasks:**
-- [ ] Implement `src/download_weather.py` using the Open-Meteo Historical
+- [x] Implement `src/download_weather.py` using the Open-Meteo Historical
       API (free, no key): Lahore, Karachi, Islamabad, Faisalabad, Multan,
       Peshawar, Quetta, Rawalpindi; hourly `temperature_2m`,
       `relative_humidity_2m`, `apparent_temperature`, `dew_point_2m`;
       2015-01-01 → 2020-05-01, timezone Asia/Karachi; retry/backoff;
       cache raw JSON per city in `data/raw/weather/`.
-- [ ] Document city coordinates and population weights in the script and
+- [x] Document city coordinates and population weights in the script and
       in `reports/2027-01-02-weather-data.md`; note Karachi weather is a
       proxy even though K-Electric load is excluded.
-- [ ] Build population-weighted national temperature/humidity series;
+- [x] Build population-weighted national temperature/humidity series;
       also keep equal-weight version for the weighting sensitivity ablation.
-- [ ] Integrity checks: hourly continuity per city, missing hours,
+- [x] Integrity checks: hourly continuity per city, missing hours,
       plausible ranges; merge test against cleaned load timestamps.
-- [ ] Attribution: Open-Meteo CC BY 4.0 credited in README and reports.
+- [x] Attribution: Open-Meteo CC BY 4.0 credited in README and reports.
 
 **Deliverables:** weather download script, raw weather cache, weighted
 national weather table, weather data report.
 **Acceptance:** weather table aligns 1:1 with cleaned load timestamps or
 every mismatch is listed; weights documented with source.
 **Commit:** `Add Open-Meteo weather download for 8 cities and weighted national series`
+
+*Done 2 January 2027: all 8 cities returned exactly 46,728 hours, 0 missing, exact 1:1 alignment with the cleaned load grid, 25 tests passing. Three national aggregates kept (population-weighted, equal-weight, weighted excluding Karachi, since NTDC load excludes K-Electric); descriptively the Karachi-inclusive weighting correlates weakest with load (0.746 vs 0.778 equal-weight) — the ablation stage will decide. See `reports/2027-01-02-weather-data.md`.*
 
 ---
 
